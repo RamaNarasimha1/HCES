@@ -1,0 +1,5 @@
+Target,Brier_Raw,Brier_Isotonic,Delta
+y_all,0.13981,0.13974,-7e-05
+y_food,0.05538,0.05542,3e-05
+y_services,0.14205,0.14205,1e-05
+y_goods,0.12207,0.12203,-4e-05

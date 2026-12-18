@@ -1,0 +1,40 @@
+{
+  "chosen_k": 30,
+  "dropped_redundant": [
+    "mean_years_edu",
+    "per_capita_exp",
+    "any_internet_user"
+  ],
+  "features": [
+    "State",
+    "max_years_edu",
+    "pct_internet_users",
+    "District",
+    "total_assets_count",
+    "mean_monthly_exp",
+    "any_meals_on_payment",
+    "Sector",
+    "NCO_2015_Code",
+    "Energy_Source_Cooking",
+    "min_age",
+    "Possess_Refrigerator",
+    "Possess_Scooter",
+    "Possess_WashingMachine",
+    "NIC_2008_Code",
+    "Possess_Laptop",
+    "share_age_18_35",
+    "Num_private_school_attended",
+    "Ration_Card_Type",
+    "LPG_subsidy_received",
+    "Social_Group_of_HH_Head",
+    "Total_Area_Land_Owned_Acres",
+    "TV_Facility_Type",
+    "Ayushman_beneficiary",
+    "LPG_subsidized_cylinders",
+    "mean_age",
+    "Possess_AirCooler",
+    "Type_of_Dwelling_Unit",
+    "Benefitted_From_PMGKY",
+    "Possess_Mobile"
+  ]
+}

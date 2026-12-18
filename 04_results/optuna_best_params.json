@@ -1,0 +1,42 @@
+{
+  "y_all": {
+    "max_depth": 10,
+    "min_child_weight": 40,
+    "learning_rate": 0.031038289915788404,
+    "subsample": 0.8741738700561885,
+    "colsample_bytree": 0.6952533624706754,
+    "reg_alpha": 0.1807839473457962,
+    "reg_lambda": 1.6693694113530737,
+    "n_estimators": 693
+  },
+  "y_food": {
+    "max_depth": 8,
+    "min_child_weight": 28,
+    "learning_rate": 0.048542888429513924,
+    "subsample": 0.9589368184471924,
+    "colsample_bytree": 0.6924964880930161,
+    "reg_alpha": 0.07082918132843367,
+    "reg_lambda": 6.597779739859726,
+    "n_estimators": 494
+  },
+  "y_services": {
+    "max_depth": 10,
+    "min_child_weight": 43,
+    "learning_rate": 0.03665952345343873,
+    "subsample": 0.8266666845524028,
+    "colsample_bytree": 0.7239014618896387,
+    "reg_alpha": 0.1429188243932317,
+    "reg_lambda": 7.436135278171071,
+    "n_estimators": 646
+  },
+  "y_goods": {
+    "max_depth": 10,
+    "min_child_weight": 74,
+    "learning_rate": 0.04116075590170448,
+    "subsample": 0.9623751620255612,
+    "colsample_bytree": 0.7431471759114888,
+    "reg_alpha": 0.024858286891879525,
+    "reg_lambda": 8.948233038974172,
+    "n_estimators": 594
+  }
+}
